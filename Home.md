@@ -6,9 +6,9 @@ Written similar to <a href="http://www.ncbi.nlm.nih.gov/pubmed/20543823">Grubb M
 <img src="http://katpyxa.info/software/AIS/emblem.png"><br />
 Includes three modules:
 <ul>
-<li><strong>AISquantPlot</strong> for characterizing and inspecting individual profiles</li>
-<li><strong>AISquantBatch</strong> for analyzing many profiles in batch</li>
-<li><strong>AISalign</strong> for averaging and aligning multiple staining of two different proteins with respect to each other</li>
+<li><strong>AISquantPlot</strong> is for characterizing and inspecting individual profiles</li>
+<li><strong>AISquantBatch</strong> is for analyzing many profiles in batch</li>
+<li><strong>AISalign</strong> is for averaging and aligning multiple staining of two different proteins with respect to each other</li>
 </ul>
 ***
 ### How to Install
@@ -19,11 +19,16 @@ Also you would need to install [ImageJ](http://rsbweb.nih.gov/ij/download.html) 
 ***
 ### AISquantPlot & AISquantBatch
 Both programs analyze profile/find reference points exactly in the same way. The only difference is that **AISquantPlot** takes as an input a single text file (profile) and plots final results. While **AISquantBatch** takes folder, analyzes every text file inside in the same fashion and doesn't show any plot. Both programs generate Excel file with results in the current folder.  
-  
-Here is detailed [step-by-step manual](http://katpyxa.info/software/AIS/AIS_quant%20manual%201.0.pdf) (written by Sam van Beuningen).  
+
+Launch **AISquantPlot** and choose <a href="https://raw2.github.com/ekatrukha/AIS/master/trace_example_ImageJ.txt">trace_example_ImageJ.txt</a> to see how it works.
+ 
+Here is detailed [step-by-step manual](http://katpyxa.info/software/AIS/AIS_quant%20manual%201.0.pdf) for **AISquantBatch**, including ImageJ part (written by Sam van Beuningen).  
   
 **AISquantPlot** is intended for initial estimation of analysis parameters (smoothing window, threshold), since it can visualize intensity profile and reference points. It is recommended to play with it and your data before performing "large-scale" analysis of many files with **AISquantBatch**.<br />
 
+***
+### AISalign
+Description is coming soon.
 ***
 Developed in <a href="http://www.cellbiology.nl/"> Cell Biology group</a> of Utrecht University. 
 Write an e-mail <a href="mailto:y.katrukha@uu.nl">for any questions</a>.
