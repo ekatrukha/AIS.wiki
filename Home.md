@@ -1,1 +1,29 @@
-Welcome to the AIS wiki!
+**Axon Initial Segment characterization/alignment tools**
+
+
+Matlab routines for analyzing fluorescence intensity profile along axon's initial segment (in 1D).<br />
+Written similar to <a href="http://www.ncbi.nlm.nih.gov/pubmed/20543823">Grubb MS, Burrone J. Nature 2010 paper</a>, check out authors <a href="http://www.grubblab.org/Matlab-scripts.php">own version</a>.<br />
+<img src="http://katpyxa.info/software/AIS/emblem.png"><br />
+Includes three modules:
+<ul>
+<li><strong>AISquantPlot</strong> for characterizing and inspecting individual profiles</li>
+<li><strong>AISquantBatch</strong> for analyzing many profiles in batch</li>
+<li><strong>AISalign</strong> for averaging and aligning multiple staining of two different proteins with respect to each other</li>
+</ul>
+***
+### How to Install
+You will need [MatLab](http://en.wikipedia.org/wiki/MATLAB) to use it. Download [all .m files](https://github.com/ekatrukha/AIS) (including padadd.m) to separate folder. Navigate inside it using MatLab file browser. If you want to work outside of it, just select the folder in MatLab browser panel and right-click "Add to Path"->"Selected folder".  
+  
+Also you would need to install [ImageJ](http://rsbweb.nih.gov/ij/download.html) to open your images and create intensity profiles.
+
+***
+### AISquantPlot & AISquantBatch
+Both programs analyze profile/find reference points exactly in the same way. The only difference is that **AISquantPlot** takes as an input a single text file (profile) and plots final results. While **AISquantBatch** takes folder, analyzes every text file inside in the same fashion and doesn't show any plot. Both programs generate Excel file with results in the current folder.  
+  
+Here is detailed [step-by-step manual](http://katpyxa.info/software/AIS/AIS_quant%20manual%201.0.pdf) (written by Sam van Beuningen).  
+  
+**AISquantPlot** is intended for initial estimation of analysis parameters (smoothing window, threshold), since it can visualize intensity profile and reference points. It is recommended to play with it and your data before performing "large-scale" analysis of many files with **AISquantBatch**.<br />
+
+***
+Developed in <a href="http://www.cellbiology.nl/"> Cell Biology group</a> of Utrecht University. 
+Write an e-mail <a href="mailto:y.katrukha@uu.nl">for any questions</a>.
