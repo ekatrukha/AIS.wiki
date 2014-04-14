@@ -30,5 +30,5 @@ Here is detailed [step-by-step manual](http://katpyxa.info/software/AIS/AIS_quan
 ### AISalign
 Description is coming soon.
 ***
-Developed in <a href="http://www.cellbiology.nl/"> Cell Biology group</a> of Utrecht University. 
-Write an e-mail <a href="mailto:y.katrukha@uu.nl">for any questions</a>.
+Developed in <a href="http://cellbiology.science.uu.nl/"> Cell Biology group</a> of Utrecht University.   
+<a href="mailto:katpyxa@gmail.com">E-mail </a>for any questions.
