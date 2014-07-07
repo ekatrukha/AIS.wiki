@@ -1,7 +1,7 @@
 **Axon Initial Segment characterization/alignment tools**
 
 
-Matlab routines for analyzing fluorescence intensity profile along axon's initial segment (in 1D).<br />
+Matlab routines for analyzing fluorescence intensity profile along axon's initial segment AIS (in 1D).<br />
 Written similar to <a href="http://www.ncbi.nlm.nih.gov/pubmed/20543823">Grubb MS, Burrone J. Nature 2010 paper</a>, check out authors <a href="http://www.grubblab.org/Matlab-scripts.php">own version</a>.<br />
 <img src="http://katpyxa.info/software/AIS/emblem.png"><br />
 Includes three modules:
@@ -28,7 +28,20 @@ Here is detailed [step-by-step manual](http://katpyxa.info/software/AIS/AIS_quan
 
 ***
 ### AISalign
-Description is coming soon.
+This routine aligns stainings of two proteins in different cells with respect to some reference point in one control protein's intensity distribution along AIS. This approach allows to average multiple stainings with respect to some feature point: maximum of intensity, 30% of max from cell body, etc.
+
+The script works with file output from **AISquantBatch**. So first you need to run it on a folder with specific order of files/filenames. It should be following:
+
+cell01_trace_of_protein1.log
+cell01_trace_of_control_protein.log
+cell02_trace_of_protein1.log
+cell02_trace_of_control_protein.log
+...etc.
+
+Where cell01_trace_of_protein1.log and cell01_trace_of_control_protein.log are line traces along the same profile line in two different channels.
+
+Then the generated Excel file must be loaded to the **AISalign** script and you will get averaged aligned normalized result.
+
 ***
 Developed in <a href="http://cellbiology.science.uu.nl/"> Cell Biology group</a> of Utrecht University.   
-<a href="mailto:katpyxa@gmail.com">E-mail </a>for any questions.
+<a href="mailto:katpyxa@gmail.com">E-mail</a> for any questions.
