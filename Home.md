@@ -10,7 +10,8 @@ Includes three modules:
 <li><strong>AISquantBatch</strong> is for analyzing many profiles in batch</li>
 <li><strong>AISalign</strong> is for averaging and aligning multiple staining of two different proteins with respect to each other</li>
 </ul>
-***
+
+
 ### How to Install
 You will need [MatLab](http://en.wikipedia.org/wiki/MATLAB) to use it. Download [all .m files](https://github.com/ekatrukha/AIS) (including padadd.m) to separate folder. Navigate inside it using MatLab file browser. If you want to work outside of it, just select the folder in MatLab browser panel and right-click "Add to Path"->"Selected folder".  
   
